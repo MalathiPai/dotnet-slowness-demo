@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# .NET Core Slowness Demo
 
 ## 📌 Overview
@@ -20,3 +21,7 @@ NOTE: PORT number may vary
 
 ```
 
+=======
+# dotnet-slowness-demo
+Demo app to demonstrate slowness behavior 
+>>>>>>> 3c412c9fab9fb396d22c372cdf2d555f88fceded
