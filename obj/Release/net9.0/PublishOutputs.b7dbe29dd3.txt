@@ -1,0 +1,9 @@
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\SlowDemoApi.exe
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\appsettings.Development.json
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\appsettings.json
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\SlowDemoApi.dll
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\SlowDemoApi.deps.json
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\SlowDemoApi.runtimeconfig.json
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\SlowDemoApi.pdb
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\malpai\SlowDemoApi\obj\Release\net9.0\PubTmp\Out\Microsoft.OpenApi.dll

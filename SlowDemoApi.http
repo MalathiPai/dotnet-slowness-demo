@@ -1,0 +1,6 @@
+@SlowDemoApi_HostAddress = http://localhost:5114
+
+GET {{SlowDemoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
