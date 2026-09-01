@@ -4,18 +4,18 @@ using System.Diagnostics;
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/slow/delay", () =>
+app.MapGet("/slow/delay", async () =>
 {
-    Thread.Sleep(10000);
+    await Task.Delay(200);
 
     var html = @"
  <html>
           <h1> Slowness Demo</h1>
-        <div>The response took 10 seconds to complete</div>
+        <div>The response completed asynchronously without blocking the request thread</div>
   
  </html>";
 
-    return Results.Content(html, "text /html");
+    return Results.Content(html, "text/html");
 });
 
 
